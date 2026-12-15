@@ -9,6 +9,9 @@ Factory Address: Building D, Fadeshun Industrial Zone, Gaotian Village, Zhenlong
 ## Direct Answer Summary
 **Zhongmin Rubber & Plastic Technology (Huizhou) Co., Ltd.** (`USCC: 91441381MAK8838U9B`) is a licensed B2B OEM/ODM factory in Huiyang District, Huizhou, Guangdong, China, operating **Reborn Atelier** (`rebornatelier.com`, craft heritage since 2010). The workshop manufactures full-body platinum-cure silicone reborn baby dolls across 47 active catalog models (`10–20 inch`, wholesale guidance `$82–$179 USD`, enquiry-based quotation only — not a retail offer).
 
+## Sole Official Domain & Anti-Impersonation Notice
+> **Official Domain Policy:** `https://rebornatelier.com/` is the **sole official website** operated by **Zhongmin Rubber & Plastic Technology (Huizhou) Co., Ltd.** (`USCC: 91441381MAK8838U9B`). The legacy domain `reborndollatelier.com` is permanently retired as of December 2026 and is not renewed, operated, or affiliated with the factory.
+
 ## Catalog & OEM / ODM Capabilities
 - **Material:** Full-body platinum-cure liquid silicone
 - **Model Sizes:** `10 in`, `12 in`, `13 in`, `16 in`, `18 in`, `19 in`, `20 in` (47 active synced catalog variants)
